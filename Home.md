@@ -1,13 +1,77 @@
-## 翻译要求
+## 术语翻译约定
 
-- 中文、英文、数字之间放一个空格。
-- 中文使用中文标点，英文用英文标点。
-- 缩写词大写，如 HTML、CSS。
+| 英文 | 建议翻译 |
+| --- | --- |
+| property | 属性 |
+| attribute | 特性 |
+| feature/functionality | 功能 |
+| getter | getter |
+| setter | setter |
+| prop | prop |
+| directive | 指令 |
+| listen/listener | 监听/监听器 |
+| observe/observer | 侦听/侦听器 |
+| watch/watcher | 侦听/侦听器 |
+| normalize (HTML code, ...) | 规范化 |
+| standardize | 标准化 |
+| emit/fire/trigger (an event) | 触发 |
+| emit (a value) | 抛出？ |
+| queue (v.) | 把……加入队列 |
+| ref | 引用 |
+| workaround (n.) | 变通办法 |
+| workaround (v.) | 绕过 |
+| convention | 约定 |
+| parse | 解析 |
+| stringify | 字符串化 |
+| side effect | 副作用 |
+| declarative | 声明式 |
+| imperative | 命令式 |
+| handler | 处理函数 |
+| you | 你 (而不用“您”) |
+| computed | 计算属性 |
+| computed property | 计算属性 |
+| guard | 守卫 |
+| hook | 钩子 |
+| truthy, falsy, thuthiness | 不翻译，保留精准的英文，但要加 MDN 的解释作为译注 |
 
-## 术语表
+- truthy: https://developer.mozilla.org/en-US/docs/Glossary/Truthy
+- falsy: https://developer.mozilla.org/en-US/docs/Glossary/Falsy
 
-- attribute 特性
-- modifier 修饰符
-- shorthand 缩写
-- transition 过渡
+## 译注写法
 
+1. 在原文需要加译者注的位置添加角标：
+  ```html
+  ... <sup>[[1]](#译者注)</sup> ... <sup>[[2]](#译者注)</sup> ...
+  ```
+2. 在文章最末尾加入译者注的内容，格式如下：
+  ```html
+  <small>
+  <div id="译者注">__译者注__</div>
+  [1] ...
+  [2] ...
+  [3] ...
+  </small>
+  ```
+
+## 标点符号
+- 逗号、句号、分号、冒号、叹号、问号，统一使用全角字符：`，。；：！？`
+- 破折号使用：`——`
+- 引号统一使用“”和‘’
+- 括号统一使用半角括号 `()`
+- 非注释部分的代码除外，保留英文标点符号。
+
+## 内联代码或代码关键字
+- 务必用反引号，即英文输入法下按键盘上 Tab 键上方的那个键输出的那个字符，括起来。
+- 包括代码注释中出现代码或代码关键字时，也要括起来。
+
+## 空格的使用
+- 英文单词和英文单词之间要有一个空格
+- 中文和英文单词之间要有一个空格
+- 英文单词和标点符号之间没有空格
+- 注意有**加粗**、*斜体*、[链接](#)等特殊情况时空格的准确运用
+  ```
+  遵守 **JavaScript 编码规范**非常重要
+  遵守 [JavaScript 编码规范](#foo)非常重要
+  更多信息详见_中文 MDN_ 的介绍页面。
+  更多信息详见[中文 MDN](#bar) 的介绍页面。
+  ```
