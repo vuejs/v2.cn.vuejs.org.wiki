@@ -42,7 +42,7 @@
 
 1. 在原文需要加译者注的位置添加角标：
   ```html
-  ... <sup>[[1]](#footnote-1)</sup> ... <sup>[[2]](#footnote-1)</sup> ...
+  ... <sup>[[1]](#footnote-1)</sup> ... <sup>[[2]](#footnote-2)</sup> ...
   ```
 2. 在文章最末尾加入译者注的内容，格式如下：
   ```html
