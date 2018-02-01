@@ -9,6 +9,7 @@
 | setter | setter |
 | prop | prop |
 | directive | 指令 |
+| mixin | 混入 |
 | listen/listener | 监听/监听器 |
 | observe/observer | 侦听/侦听器 |
 | watch/watcher | 侦听/侦听器 |
