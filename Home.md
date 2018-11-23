@@ -34,7 +34,7 @@
 | guard | 守卫 |
 | hook | 钩子 |
 | selector | 选择器 |
-| truthy, falsy, thuthiness | 不翻译，保留精准的英文，但要加 MDN 的解释作为译注 |
+| truthy, falsy, truthiness | 不翻译，保留精准的英文，但要加 MDN 的解释作为译注 |
 
 - truthy: https://developer.mozilla.org/en-US/docs/Glossary/Truthy
 - falsy: https://developer.mozilla.org/en-US/docs/Glossary/Falsy
