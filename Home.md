@@ -2,8 +2,8 @@
 
 | 英文 | 建议翻译 |
 | --- | --- |
-| property | 属性 |
-| attribute | 特性 |
+| property | 属性 ([讨论中](https://github.com/vuejs/cn.vuejs.org/issues/895)) |
+| attribute | 特性 ([讨论中](https://github.com/vuejs/cn.vuejs.org/issues/895)) |
 | feature/functionality | 功能 |
 | getter | getter |
 | setter | setter |
@@ -38,6 +38,19 @@
 
 - truthy: https://developer.mozilla.org/en-US/docs/Glossary/Truthy
 - falsy: https://developer.mozilla.org/en-US/docs/Glossary/Falsy
+
+### 被保留的英文
+
+- attribute ([讨论中](https://github.com/vuejs/cn.vuejs.org/issues/895))
+- property ([讨论中](https://github.com/vuejs/cn.vuejs.org/issues/895))
+- prop
+
+### 被保留的英文单复数问题
+
+中文翻译中夹带的英文一律以单数形式呈现。如：
+
+- props -> prop
+- children -> child
 
 ## 译注写法
 
