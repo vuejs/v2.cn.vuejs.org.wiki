@@ -44,6 +44,8 @@
 - attribute ([讨论中](https://github.com/vuejs/cn.vuejs.org/issues/895))
 - property ([讨论中](https://github.com/vuejs/cn.vuejs.org/issues/895))
 - prop
+- getter
+- setter
 
 ### 被保留的英文单复数问题
 
