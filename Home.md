@@ -41,8 +41,8 @@
 
 ### 被保留的英文
 
-- attribute ([讨论中](https://github.com/vuejs/cn.vuejs.org/issues/895))
-- property ([讨论中](https://github.com/vuejs/cn.vuejs.org/issues/895))
+- attribute
+- property
 - prop
 - getter
 - setter
