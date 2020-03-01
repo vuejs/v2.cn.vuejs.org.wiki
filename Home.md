@@ -2,8 +2,8 @@
 
 | 英文 | 建议翻译 |
 | --- | --- |
-| property | 属性 ([讨论中](https://github.com/vuejs/cn.vuejs.org/issues/895)) |
-| attribute | 特性 ([讨论中](https://github.com/vuejs/cn.vuejs.org/issues/895)) |
+| property | 不翻译 |
+| attribute | 不翻译 |
 | feature/functionality | 功能 |
 | getter | getter |
 | setter | setter |
