@@ -34,7 +34,7 @@
 | guard | 守卫 |
 | hook | 钩子 |
 | selector | 选择器 |
-| truthy, falsy, truthiness | 不翻译，保留精准的英文，但要加 MDN 的解释作为译注 |
+| truthy, falsy, truthiness | *不翻译，保留精准的英文，但要加 MDN 的解释作为译注* |
 | mutate/mutation | 变更 |
 | immutable | 不可变 |
 | mutable | 可变 |
