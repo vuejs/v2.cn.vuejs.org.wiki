@@ -2,8 +2,8 @@
 
 | 英文 | 建议翻译 |
 | --- | --- |
-| property | 不翻译 |
-| attribute | 不翻译 |
+| property | *不翻译* |
+| attribute | *不翻译* |
 | feature/functionality | 功能 |
 | getter | getter |
 | setter | setter |
@@ -35,6 +35,9 @@
 | hook | 钩子 |
 | selector | 选择器 |
 | truthy, falsy, truthiness | 不翻译，保留精准的英文，但要加 MDN 的解释作为译注 |
+| mutate/mutation | 变更 |
+| immutable | 不可变 |
+| mutable | 可变 |
 
 - truthy: https://developer.mozilla.org/en-US/docs/Glossary/Truthy
 - falsy: https://developer.mozilla.org/en-US/docs/Glossary/Falsy
