@@ -16,7 +16,7 @@
 | normalize (HTML code, ...) | 规范化 |
 | standardize | 标准化 |
 | emit/fire/trigger (an event) | 触发 |
-| emit (a value) | 抛出？ |
+| emit (a value) | 抛出 |
 | queue (v.) | 把……加入队列 |
 | ref | 引用 |
 | workaround (n.) | 变通办法 |
