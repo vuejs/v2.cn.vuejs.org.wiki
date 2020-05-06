@@ -4,10 +4,11 @@
 | --- | --- |
 | property | *不翻译* |
 | attribute | *不翻译* |
+| getter | *不翻译* |
+| setter | *不翻译* |
+| prop | *不翻译* |
+| ref | *不翻译* |
 | feature/functionality | 功能 |
-| getter | getter |
-| setter | setter |
-| prop | prop |
 | directive | 指令 |
 | mixin | 混入 |
 | listen/listener | 监听/监听器 |
@@ -18,7 +19,6 @@
 | emit/fire/trigger (an event) | 触发 |
 | emit (a value) | 抛出 |
 | queue (v.) | 把……加入队列 |
-| ref | 引用 |
 | workaround (n.) | 变通办法 |
 | workaround (v.) | 绕过 |
 | convention | 约定 |
@@ -49,6 +49,7 @@
 - prop
 - getter
 - setter
+- ref
 
 ### 被保留的英文单复数问题
 
